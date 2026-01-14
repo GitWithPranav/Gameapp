@@ -1,0 +1,34 @@
+/* Red, White & Black theme */
+:root{
+  --red:#ff2b2b;
+  --white:#ffffff;
+  --black:#000000;
+}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--black);color:var(--white);font-family:Inter,system-ui,Segoe UI,Arial,Helvetica,sans-serif;display:flex;align-items:center;justify-content:center}
+.container{width:min(980px,94%);background:#0a0a0a;padding:20px;border-radius:10px;border:2px solid rgba(255,43,43,0.12)}
+h1{text-align:center;color:var(--red);margin:0 0 10px}
+.status{display:flex;justify-content:space-between;color:var(--white);margin-bottom:12px}
+.players{display:flex;gap:16px}
+.player{flex:1;background:#080808;padding:12px;border-radius:8px;border:1px solid rgba(255,43,43,0.06)}
+.player h2{color:var(--red);margin:0 0 8px;text-align:center}
+.choices{display:flex;gap:8px;justify-content:center}
+.choice{width:72px;height:56px;display:inline-flex;align-items:center;justify-content:center;padding:8px;border-radius:8px;border:2px solid transparent;cursor:pointer;background:var(--white);color:var(--black)}
+#player1 .choice{background:var(--white);color:var(--red);border-color:var(--red)}
+#player2 .choice{background:var(--black);color:var(--white);border-color:var(--red)}
+.choice:disabled{opacity:0.6;cursor:not-allowed}
+.choice svg{width:34px;height:34px;display:block}
+.picked{color:var(--white);text-align:center;margin-top:8px}
+.picked-val{display:inline-flex;align-items:center;justify-content:center;width:48px;height:36px}
+.picked-val.p1{color:var(--red)}
+.picked-val.p2{color:var(--white)}
+.result{margin-top:14px;text-align:center;color:var(--white)}
+.round-picks{display:inline-flex;align-items:center;gap:8px;margin-top:8px;justify-content:center}
+.round-picks svg{width:28px;height:28px}
+.round-picks .vs{color:var(--white);font-weight:700;margin:0 6px}
+.controls{margin-top:8px;display:flex;gap:10px;justify-content:center}
+#next-round{background:var(--red);color:var(--white);padding:8px 14px;border-radius:6px;border:none;font-weight:800}
+#reset{background:transparent;color:var(--red);padding:8px 14px;border-radius:6px;border:1px solid var(--red);font-weight:700}
+@media (max-width:700px){
+  .players{flex-direction:column}
+}

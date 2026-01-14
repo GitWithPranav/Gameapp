@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rock Paper Scissors — Best of 5</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Rock Paper Scissors</h1>
+    <div class="status">
+      <div id="round">Round: 1 / 5</div>
+      <div id="score">Player 1: 0 — Player 2: 0</div>
+    </div>
+
+    <div class="players">
+      <section class="player" id="player1">
+        <h2>Player 1</h2>
+        <div class="choices">
+          <button data-choice="rock" class="choice">Rock</button>
+          <button data-choice="paper" class="choice">Paper</button>
+          <button data-choice="scissors" class="choice">Scissors</button>
+        </div>
+        <div class="picked">Picked: <span class="picked-val">—</span></div>
+      </section>
+
+      <section class="player" id="player2">
+        <h2>Computer</h2>
+        <div class="choices">
+          <button data-choice="rock" class="choice" disabled>Rock</button>
+          <button data-choice="paper" class="choice" disabled>Paper</button>
+          <button data-choice="scissors" class="choice" disabled>Scissors</button>
+        </div>
+        <div class="picked">Picked: <span class="picked-val">—</span></div>
+      </section>
+    </div>
+
+    <div class="result">
+      <div id="round-result">Make selections to play the round.</div>
+      <div class="controls">
+        <button id="next-round" disabled>Next Round</button>
+        <button id="reset">Reset Game</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
